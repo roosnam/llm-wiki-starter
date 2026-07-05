@@ -1,0 +1,7 @@
+# OS
+.DS_Store
+
+# Obsidian per-user state (keep the rest of .obsidian if you commit vault settings)
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
